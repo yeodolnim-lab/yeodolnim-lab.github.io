@@ -1,492 +1,114 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <title>RunReel Privacy Policy</title>
-
-  <style>
-    body {
-      font: 16px/1.65 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      max-width: 860px;
-      margin: 40px auto;
-      padding: 0 22px;
-      color: #17211c;
-    }
-
-    h1, h2 {
-      line-height: 1.25;
-    }
-
-    h2 {
-      margin-top: 2rem;
-      color: #075985;
-    }
-
-    .meta {
-      color: #53625b;
-    }
-
-    .links {
-      margin: 1.5rem 0;
-      padding: 14px 16px;
-      border-left: 4px solid #075985;
-      background: #f0f9ff;
-    }
-
-    li {
-      margin: 0.35rem 0;
-    }
-
-    a {
-      color: #0369a1;
-    }
-
-    hr {
-      margin: 3rem 0;
-      border: 0;
-      border-top: 1px solid #d1d5db;
-    }
-
-    @media (prefers-color-scheme: dark) {
-      body {
-        background: #111815;
-        color: #e4ece7;
-      }
-
-      h2 {
-        color: #7dd3fc;
-      }
-
-      .meta {
-        color: #b8c4bd;
-      }
-
-      .links {
-        background: #17232a;
-      }
-
-      a {
-        color: #7dd3fc;
-      }
-
-      hr {
-        border-top-color: #374151;
-      }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RunReel Privacy Policy</title>
+<style>body{margin:2rem auto;padding:0 1.25rem;max-width:49rem;font:1rem/1.65 system-ui,sans-serif;color:#17211c;background:#f9fbfa}h1,h2,h3{line-height:1.25}h3{margin-top:1.7rem}nav{display:flex;gap:.5rem 1rem;flex-wrap:wrap}section{border-top:1px solid #c8d8d0;margin:1.8rem 0;padding-top:.75rem}a{color:#07553d;text-underline-offset:.15em}a:focus-visible{outline:2px solid #046548;outline-offset:.2rem}</style>
 </head>
-
 <body>
-
-<h1>RunReel Privacy Policy</h1>
-
-<p class="meta">
-  <strong>Effective date:</strong> October 12, 2026<br>
-  <strong>Developer:</strong> Team DM Studio<br>
-  <strong>Contact:</strong>
-  <a href="mailto:yeodolnim@gmail.com">yeodolnim@gmail.com</a>
-</p>
-
-<div class="links">
-  <strong>Useful links</strong><br>
-  <a href="https://yeodolnim-lab.github.io/runreel-account-delete.html">
-    RunReel Account Deletion
-  </a><br>
-  <a href="https://yeodolnim-lab.github.io/">
-    Team DM Studio
-  </a>
-</div>
-
-<h2>1. Scope</h2>
-
-<p>
-  RunReel records running, walking, treadmill, trail running, hiking,
-  and cycling activities and helps users create route stories,
-  share images, and videos.
-</p>
-
-<p>
-  RunReel is a general fitness application and is not a medical device.
-  It does not diagnose, treat, or prevent disease. BMI, calories, GPS,
-  elevation, pace, speed, and similar values may be estimates.
-</p>
-
-<h2>2. Information RunReel Processes</h2>
-
-<ul>
-  <li>
-    <strong>Account information:</strong>
-    email address, Firebase user ID, authentication state,
-    and email-verification state.
-    RunReel does not store plaintext passwords.
-  </li>
-
-  <li>
-    <strong>Location information:</strong>
-    precise GPS position, timestamps, accuracy, speed,
-    bearing, and altitude for outdoor activity recording.
-  </li>
-
-  <li>
-    <strong>Activity and fitness information:</strong>
-    activity type, distance, duration, moving and rest time,
-    pace or speed, steps, cadence, laps, elevation,
-    highest point, and estimated calories.
-  </li>
-
-  <li>
-    <strong>Health profile and goals:</strong>
-    height, weight history, target weight, informational BMI,
-    unit preferences, and weekly or monthly distance goals.
-  </li>
-
-  <li>
-    <strong>User content:</strong>
-    Route Story titles, descriptions, and photos or videos
-    explicitly selected by the user.
-  </li>
-
-  <li>
-    <strong>Technical information:</strong>
-    service and device request information processed by Firebase,
-    Firebase App Check, Mapbox, Google Play services,
-    and Android as required to provide app functionality
-    and protect the service from abuse.
-  </li>
-</ul>
-
-<h2>3. Guest Mode and Local Storage</h2>
-
-<p>
-  RunReel can be used without creating an account.
-</p>
-
-<p>
-  In Guest mode, workouts, routes, weight records,
-  health-profile information, goals, Route Story content,
-  settings, and media references are stored locally on the device
-  using Android Room or Preferences DataStore.
-</p>
-
-<p>
-  Exported images and videos may be stored in user-visible device media.
-  Local data remains until the user deletes it, clears the app's data,
-  or uninstalls the app, subject to Android backup and device settings.
-</p>
-
-<h2>4. Optional Account and Cloud Sync</h2>
-
-<p>
-  RunReel uses Firebase Authentication for email/password authentication
-  and Google sign-in.
-</p>
-
-<p>
-  Cloud Sync is optional. When Cloud Sync is enabled for a signed-in
-  and verified account, RunReel may upload activity records,
-  compressed GPS routes, laps, cadence information, height,
-  weight records, target weight, goals, Route Story text,
-  and supported Story image data to Firebase Firestore
-  and Cloud Storage.
-</p>
-
-<p>
-  This information is used for synchronization, backup,
-  migration, and restoration across supported devices.
-</p>
-
-<p>
-  Cloud data is isolated using the signed-in Firebase user ID.
-  Turning Cloud Sync off stops future synchronization,
-  but does not automatically delete data that was previously
-  synchronized to the cloud.
-</p>
-
-<h2>5. Location</h2>
-
-<p>
-  Precise location is requested when the user starts an outdoor
-  RUN, WALK, HIKE, TRAIL_RUN, or CYCLE activity.
-  TREADMILL activities do not require GPS location.
-</p>
-
-<p>
-  Location information is used to calculate and display routes,
-  distance, pace or speed, elevation, maps, activity summaries,
-  Route Stories, share cards, and videos.
-</p>
-
-<p>
-  Mapbox may process IP addresses and device or request metadata
-  when map services are used.
-</p>
-
-<p>
-  Users should take care when sharing routes that could reveal
-  sensitive locations such as a home, workplace, school,
-  or frequently visited private location.
-</p>
-
-<h2>6. Photos and Videos</h2>
-
-<p>
-  RunReel uses Android's system photo selection features
-  and accesses media selected by the user.
-</p>
-
-<p>
-  Selected photos and videos may be used in Route Story,
-  Share Studio, and Video Studio.
-</p>
-
-<p>
-  Story images are uploaded to RunReel's cloud storage only
-  when the applicable Cloud Sync feature is enabled.
-</p>
-
-<p>
-  When the user exports or shares generated media,
-  the destination is selected by the user through Android.
-  Generated exports remain on the device until the user deletes them.
-</p>
-
-<h2>7. Service Providers</h2>
-
-<p>RunReel may use the following service providers:</p>
-
-<ul>
-  <li>
-    <strong>Firebase Authentication:</strong>
-    account authentication and sign-in.
-  </li>
-
-  <li>
-    <strong>Firebase Firestore and Cloud Storage:</strong>
-    optional synchronization, backup, and restore.
-  </li>
-
-  <li>
-    <strong>Firebase App Check:</strong>
-    application and device attestation and abuse protection.
-    Release builds use Play Integrity where supported.
-  </li>
-
-  <li>
-    <strong>Mapbox:</strong>
-    maps, terrain, route display, map snapshots,
-    and required attribution.
-  </li>
-
-  <li>
-    <strong>Google Play services Location:</strong>
-    device-location information used for outdoor activity recording.
-  </li>
-
-  <li>
-    <strong>Google Credential Manager:</strong>
-    user-initiated Google account sign-in.
-  </li>
-</ul>
-
-<h2>8. Advertising</h2>
-
-<p>
-  RunReel 1.0 release builds are configured not to request
-  or display advertising.
-</p>
-
-<p>
-  Google Mobile Ads or related consent components may be used
-  during development or testing, but production advertising
-  will not be enabled unless a future RunReel release explicitly
-  introduces advertising and the applicable privacy disclosures
-  and Google Play declarations are updated.
-</p>
-
-<h2>9. Purposes of Processing and User Choices</h2>
-
-<p>
-  RunReel processes information to provide activity tracking,
-  maps, activity history, recovery of records, goals,
-  account security, optional synchronization, Route Story,
-  share-card creation, video creation, service protection,
-  and troubleshooting.
-</p>
-
-<p>
-  Users may use Guest mode, deny optional permissions,
-  choose not to select photos or videos,
-  keep Cloud Sync disabled,
-  or avoid network-backed features.
-</p>
-
-<h2>10. Security and International Processing</h2>
-
-<p>
-  RunReel uses measures such as Android application sandboxing,
-  scoped storage, runtime permissions, authenticated Firebase rules,
-  Firebase App Check, and HTTPS/TLS connections.
-</p>
-
-<p>
-  No electronic system can guarantee absolute security.
-  Third-party service providers may process information
-  in countries other than the user's country,
-  according to their applicable terms and privacy policies.
-</p>
-
-<h2>11. Retention and Deletion</h2>
-
-<p>
-  Local records remain until deleted by the user,
-  the application's data is cleared,
-  or the application is uninstalled,
-  subject to Android device and backup settings.
-</p>
-
-<p>
-  Cloud-synchronized RunReel data remains until the user
-  deletes it through RunReel's account-deletion process
-  or it is otherwise removed under applicable legal
-  or security requirements.
-</p>
-
-<p>
-  The in-app account deletion path is:
-  <strong>Settings → Account → Delete Account</strong>.
-</p>
-
-<p>
-  The account-deletion process deletes data in RunReel's
-  Firestore and Cloud Storage namespace and then requests deletion
-  of the associated Firebase Authentication account.
-</p>
-
-<p>
-  Firebase Authentication may be shared with other applications
-  within the same Firebase project.
-  RunReel warns the user before authentication-account deletion
-  because deleting that authentication identity may affect
-  the ability to sign in to those applications.
-  RunReel does not intentionally delete unrelated applications'
-  Firestore or Cloud Storage data.
-</p>
-
-<p>
-  An external account-deletion pathway is available here:
-  <a href="https://yeodolnim-lab.github.io/runreel-account-delete.html">
-    RunReel Account Deletion
-  </a>.
-</p>
-
-<p>
-  No special retention period is currently claimed after
-  a completed deletion request, except where limited retention
-  is required for legal obligations, security, fraud prevention,
-  dispute resolution, or an unresolved request.
-</p>
-
-<h2>12. Children</h2>
-
-<p>
-  RunReel is not intentionally directed to children.
-  The app's Google Play target-audience settings and distribution
-  must remain consistent with its fitness, location, account,
-  media, and any future advertising features.
-</p>
-
-<h2>13. Changes to This Policy</h2>
-
-<p>
-  This Privacy Policy may be updated when RunReel features,
-  service providers, data practices, or legal requirements change.
-  Material changes will be reflected on this page
-  with an updated effective date when appropriate.
-</p>
-
-<h2>14. Contact</h2>
-
-<p>
-  Questions about privacy, personal information,
-  Cloud Sync, or account deletion can be sent to:
-</p>
-
-<p>
-  <strong>Email:</strong>
-  <a href="mailto:yeodolnim@gmail.com">yeodolnim@gmail.com</a>
-</p>
-
-<p>
-  <strong>Developer website:</strong>
-  <a href="https://yeodolnim-lab.github.io/">
-    https://yeodolnim-lab.github.io/
-  </a>
-</p>
-
-<p>
-  <strong>Account deletion:</strong>
-  <a href="https://yeodolnim-lab.github.io/runreel-account-delete.html">
-    https://yeodolnim-lab.github.io/runreel-account-delete.html
-  </a>
-</p>
-
-<hr>
-
-<h1 lang="ko">RunReel 개인정보처리방침 요약</h1>
-
-<p lang="ko">
-  RunReel은 러닝, 걷기, 하이킹, 트레일 러닝, 사이클 등의 야외 운동 기록을 위해
-  정밀 위치정보를 처리하며, 운동 기록·키·체중·목표체중·운동 목표 및
-  사용자가 직접 선택한 사진이나 동영상 등을 처리할 수 있습니다.
-</p>
-
-<p lang="ko">
-  RunReel은 계정을 만들지 않고 게스트 모드로 사용할 수 있습니다.
-  게스트 데이터는 기본적으로 기기 내부에 저장됩니다.
-</p>
-
-<p lang="ko">
-  로그인한 사용자가 Cloud Sync를 사용하는 경우에만
-  운동 기록, GPS 경로, 랩 기록, 키·체중·목표체중·운동 목표,
-  Route Story 정보 및 지원되는 Story 이미지 데이터가
-  Firebase에 동기화될 수 있습니다.
-</p>
-
-<p lang="ko">
-  트레드밀 활동에는 GPS 위치정보가 필요하지 않습니다.
-</p>
-
-<p lang="ko">
-  RunReel 1.0 출시 버전은 광고를 요청하거나 표시하지 않습니다.
-</p>
-
-<p lang="ko">
-  RunReel은 의료기기가 아니며 의료 진단, 치료 또는 질병 예방 서비스를 제공하지 않습니다.
-  BMI, 칼로리, 거리, 고도, 페이스 등의 일부 값은 추정치일 수 있습니다.
-</p>
-
-<p lang="ko">
-  앱의 <strong>설정 → 계정 → 계정 삭제</strong> 메뉴에서
-  RunReel 클라우드 데이터 및 Firebase 인증 계정 삭제를 요청할 수 있습니다.
-</p>
-
-<p lang="ko">
-  앱 외부에서도 아래 계정 삭제 안내 페이지를 이용할 수 있습니다.<br>
-  <a href="https://yeodolnim-lab.github.io/runreel-account-delete.html">
-    RunReel 계정 삭제 안내
-  </a>
-</p>
-
-<p lang="ko">
-  개인정보 및 계정 삭제 관련 문의:<br>
-  <strong>
-    <a href="mailto:yeodolnim@gmail.com">
-      yeodolnim@gmail.com
-    </a>
-  </strong>
-</p>
-
+<header><h1>RunReel Privacy Policy</h1><nav aria-label="Languages"><a href="#en" lang="en" hreflang="en">English</a><a href="#ko" lang="ko" hreflang="ko">한국어</a><a href="#ja" lang="ja" hreflang="ja">日本語</a><a href="#zh-CN" lang="zh-CN" hreflang="zh-CN">简体中文</a><a href="#es" lang="es" hreflang="es">Español</a></nav></header>
+<main>
+<section id="en" lang="en" aria-labelledby="en-title"><h2 id="en-title">RunReel Privacy Policy</h2>
+<h3>Account and activity data</h3>
+<p>Team DM Studio operates RunReel. You can record as a guest. When you choose email or Google sign-in, Firebase processes your email, account identifier, sign-in status and authentication information such as IP address and SDK information.</p>
+<p>Outdoor recording uses precise location, times, and route measurements for activity tracking, maps and exports. Treadmill recording does not require GPS. RunReel records fitness data, including activities, laps and steps, and can store weight, height and goals. Manual body composition, measurement tags, health notes and app copies of body photos stay in the private Health store on your device and are excluded from Firebase sync, Android app backup and device transfer.</p>
+<p>You control location and media access in Android settings. During an outdoor workout, RunReel can continue recording location with a visible workout notification while the app is off screen.</p>
+<h3>Cloud Sync and Android backup</h3>
+<p>Cloud Sync is off by default. If you enable it, Firebase Firestore and Storage keep the account’s workouts, routes, laps, ordinary weight, supported profile and goal settings and Route Story content, including photo derivatives. Restore is a separate action. Turning sync off stops future transfers through this feature. Existing cloud copies are retained until account deletion or an applicable retention limit. Android backup and device transfer can separately include the regular activity and weight database, selected settings, video drafts and Route Story photo copies, depending on your Android settings.</p>
+<h3>Photos, videos, maps and sharing</h3>
+<p>RunReel accesses media you choose and can use the Android camera for Route Story. Studio inputs and exports stay outside RunReel Cloud Sync. When you share an export, the selected recipient can receive it. Mapbox provides maps, terrain and snapshots and can process network request information and de-identified location and usage telemetry. You can manage Mapbox telemetry through the map’s attribution information menu. Firebase and Google provide authentication, cloud services, abuse prevention (including App Check with Play Integrity), and Android location and sign-in features. Voice guidance uses Android text-to-speech. The release app has no ads and does not directly include Firebase Analytics or Crashlytics.</p>
+<p>Map requests may reveal the map area and network information such as IP address. A shared image or video may show your route, location, or information you included.</p>
+<h3>Health Connect integration</h3>
+<p>Health Connect is optional. When you connect and grant write access, RunReel can send the activity type, start and end times, distance, and available recorded pauses for supported workouts recorded directly in RunReel to Android Health Connect. You select which eligible previous workouts to send. Automatic export is off by default and applies only to workouts you complete after turning it on when RunReel can verify the source and complete pause timeline. GPS route sharing is also off by default. If you enable route sharing and grant its separate write permission, RunReel can include the recorded GPS route with any existing RunReel route corrections applied.</p>
+<p>No weight, body composition, heart rate, measurement tags, health notes or photos are sent through Health Connect.</p>
+<p>This integration sends only the workout data described above. RunReel does not read records from Health Connect through this integration. To support accurate exports, RunReel stores the recording source and pause information for workouts it records, integration settings, and export status on the device. You can check export status in RunReel. This feature operates separately from optional Firebase Cloud Sync. Other apps you grant permission to read Health Connect can use the exported records under their own policies. Disconnecting in RunReel or revoking permissions in Android stops future exports. Deleting your RunReel account also removes that account’s local integration data. You can separately review or delete previously exported records in Android Health Connect’s data controls.</p>
+<p>To review the connection, open Settings → External services → Health Connect in RunReel. RunReel stores its separate integration settings, recording-source details, pause information and export status in device-private storage excluded from Android app backup and device-to-device transfer.</p>
+<h3>Retention and deletion</h3>
+<p>Request account deletion from Settings → Account or the official page linked below. Team DM Studio verifies the requester using the account’s verified email address, then blocks RunReel cloud access and checks the scope of the deletion. Support confirms completion after the RunReel registration and associated active cloud data have been removed. If you still have the app, support can ask you to sign in again and use Clean account data on this device after verification. This step removes the eligible local data of that account and reports device cleanup to support. Other apps’ sign-in and data remain available. Copies on other devices, guest records, gallery originals, exports, recipient copies and Android backups are managed separately. We keep the minimum status needed to prevent the deleted RunReel account from being recreated. Deleted files may stay temporarily recoverable according to the Cloud Storage recovery settings. We retain limited processing records for confirmation and applicable security or legal needs.</p>
+<p>RunReel uses app-private storage where applicable, encrypted transmission to remote services, and authenticated access to its cloud storage, limited to the account. Contact support below for help accessing, correcting or deleting your data.</p>
+<p><a href="mailto:yeodolnim@gmail.com">Email support</a> · <a href="https://yeodolnim-lab.github.io/runreel-account-delete.html#en">Official account deletion page</a></p>
+</section>
+<section id="ko" lang="ko" aria-labelledby="ko-title"><h2 id="ko-title">RunReel 개인정보처리방침</h2>
+<h3>계정과 운동 데이터</h3>
+<p>Team DM Studio는 RunReel을 운영합니다. 게스트로 기록할 수 있습니다. 이메일 또는 Google 로그인을 선택하면 Firebase가 이메일, 계정 식별자, 로그인 상태, 요청 IP와 SDK 정보 등 인증에 필요한 정보를 처리합니다.</p>
+<p>야외 운동은 정밀 위치, 시각, 경로 측정값을 기록·지도·내보내기에 사용합니다. 트레드밀 운동에는 GPS가 필요하지 않습니다. 운동·랩·걸음 등 피트니스 정보와 체중·키·목표를 저장할 수 있습니다. 수동 입력한 인바디, 측정 상황 태그, 건강 메모와 앱이 복사한 몸 사진은 기기 내 Health 전용 저장소에만 보관되며 Firebase 동기화·Android 앱 백업·기기 간 전송에서 제외됩니다.</p>
+<p>Android 설정에서 위치와 미디어 접근을 관리할 수 있습니다. 야외 운동 기록 중에는 앱이 화면에 표시되지 않아도 운동 알림과 함께 위치를 계속 기록할 수 있습니다.</p>
+<h3>Cloud Sync와 Android 백업</h3>
+<p>Cloud Sync는 기본적으로 꺼져 있습니다. 켜면 Firebase Firestore 및 Storage에 운동, 경로, 랩, 일반 체중, 지원하는 프로필·목표 설정과 Route Story 내용 및 사진 파생본을 저장합니다. 복원은 별도 동작입니다. Cloud Sync를 끄면 이후 동기화가 중단되며 이미 저장된 항목은 계정 삭제나 해당 보존 기간 종료까지 남을 수 있습니다. Android 백업 및 기기 간 전송에는 Android 설정에 따라 일반 운동·체중 DB와 일부 설정, 영상 초안, Route Story 사진 사본이 포함될 수 있습니다.</p>
+<h3>사진·영상·지도와 외부 공유</h3>
+<p>선택한 미디어에 접근하며 Route Story에는 Android 카메라를 사용할 수 있습니다. 스튜디오의 일반 입력과 내보낸 파일은 RunReel Cloud Sync에 전송하지 않습니다. 공유를 선택하면 지정한 대상이 결과물을 받을 수 있습니다. Mapbox는 지도·지형·캡처 기능을 제공하며 네트워크 요청 정보와 비식별 위치·사용 텔레메트리를 처리할 수 있습니다. 텔레메트리는 지도 저작권 정보 메뉴에서 관리할 수 있습니다. Firebase와 Google은 인증, 클라우드, Play Integrity 기반 App Check 등 악용 방지, Android 위치 및 로그인 기능을 제공합니다. 음성 안내는 Android TTS를 사용합니다. 출시 앱은 광고를 제공하지 않으며 Firebase Analytics와 Crashlytics를 직접 포함하지 않습니다.</p>
+<p>지도 요청에는 지도의 대상 지역과 IP 주소 등 네트워크 정보가 드러날 수 있습니다. 공유한 이미지나 영상에 운동 경로, 위치 또는 결과물에 포함한 정보가 표시될 수 있습니다.</p>
+<h3>Health Connect 연동</h3>
+<p>Health Connect는 선택 기능입니다. 연결 및 쓰기 권한을 허용하면 RunReel에서 직접 기록한 지원 운동의 종류, 시작·종료 시각, 거리와 확인 가능한 일시정지 구간을 Android Health Connect에 보낼 수 있습니다. 전송 가능한 기존 운동은 직접 선택합니다. 자동 전송은 기본적으로 꺼져 있으며, 활성화 후 새로 완료한 운동 중 기록 출처와 일시정지 타임라인이 확인된 운동에만 적용됩니다. GPS 경로 공유도 기본적으로 꺼져 있습니다. 경로 공유를 켜고 별도의 쓰기 권한을 허용하면 RunReel이 적용한 기존 경로 보정을 반영한 실제 GPS 경로가 포함될 수 있습니다.</p>
+<p>체중, 인바디, 심박수, 측정 상황 태그, 건강 메모와 사진은 Health Connect 전송 범위에서 제외합니다.</p>
+<p>이 연동의 전송 범위는 위의 운동 정보에 한정됩니다. RunReel은 이 연동에서 Health Connect의 기록을 읽어오지 않습니다. 정확한 전송을 위해 직접 측정한 운동의 기록 출처와 일시정지 정보, 연동 설정과 전송 상태를 기기 내부에 보관합니다. 전송 상태는 RunReel에서 확인할 수 있습니다. 이 기능은 선택적인 Firebase Cloud Sync와 별도로 작동합니다. Health Connect에서 읽기 권한을 받은 다른 앱은 각 앱의 정책에 따라 해당 운동 기록을 사용할 수 있습니다. RunReel에서 연결을 해제하거나 Android에서 권한을 철회하면 이후 전송이 차단됩니다. RunReel 계정을 삭제하면 해당 계정의 기기 내부 연동 데이터도 정리됩니다. 이전에 전송한 운동 기록은 Android Health Connect의 데이터 관리에서 별도로 확인하거나 삭제할 수 있습니다.</p>
+<p>RunReel의 설정 → 외부 서비스 연동 → Health Connect에서 연동 상태를 확인할 수 있습니다. 별도의 연동 설정, 기록 출처·일시정지 정보와 전송 상태는 Android 앱 백업 및 기기 간 전송에서 제외된 기기 내 앱 전용 저장소에 보관합니다.</p>
+<h3>보관 및 삭제</h3>
+<p>설정 → 계정 또는 아래 공식 페이지에서 계정 삭제를 요청할 수 있습니다. Team DM Studio는 계정에 등록된 검증 이메일로 본인을 확인한 뒤 RunReel 클라우드 접근을 차단하고 삭제 범위를 확인합니다. RunReel 계정 등록과 활성 클라우드 자료를 정리한 뒤 운영자가 완료를 안내합니다. 앱을 사용할 수 있다면 본인 확인 후 다시 로그인해 ‘이 기기의 계정 데이터 정리’를 선택할 수 있습니다. 해당 계정의 이 기기 앱 전용 자료를 정리하고 운영자에게 기기 처리 상태를 전달합니다. 다른 앱의 로그인과 데이터는 유지됩니다. 다른 기기 사본, 게스트 기록, 갤러리 원본, 내보낸 자료, 수신자 사본과 Android 백업은 별도로 관리합니다. 폐쇄된 RunReel 계정의 재생성을 막는 데 필요한 최소 상태를 보관합니다. 삭제한 파일은 Cloud Storage 복구 설정에 따라 일시 보관될 수 있습니다. 확인과 법령·보안상 필요한 범위에서 제한된 처리 기록을 보관합니다.</p>
+<p>RunReel은 해당 자료에 앱 전용 저장소, 원격 서비스 전송 암호화 및 계정별 클라우드 접근 제한을 적용합니다. 아래 연락처로 개인정보 열람·정정·삭제와 관련해 문의할 수 있습니다.</p>
+<p><a href="mailto:yeodolnim@gmail.com">이메일로 문의·삭제 요청</a> · <a href="https://yeodolnim-lab.github.io/runreel-account-delete.html#ko">공식 계정 삭제 페이지</a></p>
+</section>
+<section id="ja" lang="ja" aria-labelledby="ja-title"><h2 id="ja-title">RunReel プライバシーポリシー</h2>
+<h3>アカウントと運動データ</h3>
+<p>RunReel の運営者は Team DM Studio です。ゲストでも記録できます。メールまたは Google でログインすると、Firebase はメールアドレス、アカウント識別子、認証状態、IP アドレスや SDK 情報を処理します。</p>
+<p>屋外アクティビティでは、正確な位置、時刻、ルート情報を記録、地図、書き出しに使用します。トレッドミルには GPS は不要です。運動、ラップ、歩数のほか、体重、身長、目標を保存できます。手入力の体組成、測定タグ、健康メモ、体の写真のアプリ内コピーは端末内の専用領域に保管され、Firebase 同期、Android のアプリバックアップ、端末間転送の対象外です。</p>
+<p>位置情報とメディアへのアクセスは Android の設定で管理できます。屋外運動の記録中は、アプリが画面に表示されていない間も運動の通知を表示して位置を記録することがあります。</p>
+<h3>クラウド同期と Android バックアップ</h3>
+<p>クラウド同期は初期状態でオフです。有効にすると、運動、ルート、ラップ、通常の体重、対象の設定・目標、ルートストーリーとその写真の派生画像が Firebase に保存されます。復元は別の操作です。同期を止めても、既に保存された情報はアカウントの削除や保存期限まで残る場合があります。Android の設定に応じて、通常の運動・体重 DB、一部の設定、動画の下書きとルートストーリーの写真のコピーがバックアップ・転送される場合があります。</p>
+<h3>写真・動画・地図と共有</h3>
+<p>選択したメディアにアクセスし、ルートストーリーでカメラを使えます。スタジオの素材・書き出したファイルは RunReel のクラウド同期の対象外です。共有先には選んだファイルが送られます。地図・地形・画像を提供する Mapbox は、通信情報や個人を特定しない位置・利用テレメトリを処理することがあります。テレメトリは地図の著作権情報メニューで管理できます。Firebase と Google は認証、クラウド、不正防止（Play Integrity による App Check を含む）、位置とログイン機能を提供します。音声案内は Android の読み上げを使用します。製品版に広告はなく、Firebase Analytics と Crashlytics は直接組み込まれていません。</p>
+<p>地図のリクエストには表示対象の地域や IP アドレスなどの通信情報が含まれる場合があります。共有した画像や動画にはルート、位置、利用者が追加した情報が表示される場合があります。</p>
+<h3>ヘルスコネクト連携</h3>
+<p>ヘルスコネクトとの連携は任意です。連携して書き込み権限を許可すると、RunReel で直接記録した対応ワークアウトの種類、開始・終了時刻、距離、記録済みの一時停止区間を Android のヘルスコネクトに送信できます。過去のワークアウトは送信対象から個別に選びます。自動送信は初期設定でオフです。オンにした後に完了し、記録元とすべての一時停止区間を確認できるワークアウトのみが対象です。GPS ルートの共有も初期設定でオフです。ルート共有をオンにし、個別の書き込み権限を許可すると、RunReel で適用したルート補正を反映した実際の GPS ルートを含めることができます。</p>
+<p>体重、体組成、心拍数、測定タグ、健康メモ、写真はヘルスコネクトへの送信対象外です。</p>
+<p>この連携で送信されるのは、上記のワークアウト情報に限られます。RunReel はこの連携でヘルスコネクトの記録を読み取りません。正確な送信のため、RunReel で記録したワークアウトの記録元と一時停止情報、連携設定、送信状況は端末内に保存されます。送信状況は RunReel で確認できます。この機能は任意の Firebase クラウド同期とは独立しています。ヘルスコネクトの読み取りを許可した他のアプリは、各アプリのポリシーに沿って送信済みの記録を使用できます。RunReel で接続を解除するか、Android で権限を取り消すと、以後の送信が停止します。RunReel アカウントを削除すると、そのアカウントの端末内の連携データも削除されます。送信済みの記録の確認や削除は、Android のヘルスコネクトのデータ管理から別途行えます。</p>
+<p>RunReel の「設定 → 外部サービス連携 → ヘルスコネクト」で連携状態を確認できます。連携設定、記録元、一時停止情報、送信状況は端末内のアプリ専用領域に保存され、Android のアプリバックアップおよび端末間転送の対象外です。</p>
+<h3>保存と削除</h3>
+<p>設定 → アカウント、または下の公式ページから削除を申請できます。Team DM Studio は確認済みの登録メールで本人を確認し、RunReel のクラウドアクセスを停止してから削除範囲を確認します。RunReel アカウントと使用中のクラウドデータを削除した後、運営者が完了をお知らせします。アプリを使用できる場合は案内後に再ログインし、この端末のアカウントデータを削除できます。端末の処理結果が運営者に伝わります。他のアプリのログインとデータは保たれます。他端末、ゲストデータ、ギャラリー原本、書き出し、共有先のコピー、Android バックアップは別途管理します。再作成防止に必要な最小限の状態と、確認や法令・セキュリティ上必要な処理記録を保持します。削除済みのファイルは Cloud Storage の復旧設定に応じて一時的に保持される場合があります。</p>
+<p>該当するデータにはアプリ専用領域、リモートサービスとの暗号化通信、アカウントごとの認証済みクラウドアクセスを使用します。開示、訂正、削除に関するお問い合わせは下の窓口で受け付けます。</p>
+<p><a href="mailto:yeodolnim@gmail.com">メールでサポートに連絡</a> · <a href="https://yeodolnim-lab.github.io/runreel-account-delete.html#ja">公式アカウント削除ページ</a></p>
+</section>
+<section id="zh-CN" lang="zh-CN" aria-labelledby="zh-CN-title"><h2 id="zh-CN-title">RunReel 隐私政策</h2>
+<h3>账号和运动数据</h3>
+<p>Team DM Studio 运营 RunReel。您可以使用访客模式。若选择邮箱或 Google 登录，Firebase 会处理邮箱地址、账号标识、认证状态、IP 地址及 SDK 信息。</p>
+<p>户外运动会使用精确位置、时间和路线信息来记录运动、显示地图和导出内容。跑步机模式不需要 GPS。应用可记录运动、分段、步数以及体重、身高和目标。手动输入的体成分、测量标签、健康备注及身体照片的应用副本仅存于本机专用健康存储，不参与 Firebase 同步、Android 应用备份和设备间传输。</p>
+<p>您可以在 Android 设置中管理位置和媒体访问权限。记录户外运动时，即使应用不在屏幕上，也可能在显示运动通知的情况下继续记录位置。</p>
+<h3>云同步与 Android 备份</h3>
+<p>云同步默认关闭。开启后，Firebase 会存储运动、路线、分段、普通体重、支持的资料和目标设置以及路线故事及其照片衍生文件。恢复需单独操作。关闭同步后，云端已有数据可能保留至账号删除或适用保留期结束。根据 Android 设置，普通运动及体重数据库、部分设置、视频草稿和路线故事照片副本可能被备份或传输。</p>
+<h3>照片、视频、地图与分享</h3>
+<p>应用会访问您选取的媒体，路线故事可使用 Android 相机。工作室素材和导出文件不参与 RunReel 云同步。您选择分享时，指定的接收方可以收到文件。Mapbox 提供地图、地形和地图截图，可能处理网络请求信息和去标识化的位置及使用遥测数据。您可在地图署名信息菜单中管理遥测。Firebase 和 Google 提供认证、云服务、滥用防护（包括使用 Play Integrity 的 App Check）以及 Android 位置和登录功能。语音提示使用 Android 文字转语音。正式版没有广告，也未直接集成 Firebase Analytics 或 Crashlytics。</p>
+<p>地图请求可能包含所请求的地理区域及 IP 地址等网络信息。分享的图片或视频可能显示运动路线、位置或您选择添加的信息。</p>
+<h3>Health Connect 连接</h3>
+<p>Health Connect 连接为可选功能。连接并授予写入权限后，RunReel 可将直接在 RunReel 中记录的受支持运动的类型、开始和结束时间、距离以及已记录的暂停时段发送到 Android Health Connect。您可以自行选择要发送的符合条件的历史运动。自动发送默认关闭，仅适用于开启后完成且可核实记录来源和完整暂停时间线的运动。GPS 路线共享也默认关闭。开启路线共享并授予单独的写入权限后，可发送该次运动实际记录的 GPS 路线，其中会应用 RunReel 中已有的路线修正。</p>
+<p>体重、体成分、心率、测量标签、健康备注和照片不会通过此功能发送到 Health Connect。</p>
+<p>此功能仅发送上述运动信息。RunReel 不会通过此功能读取 Health Connect 中的记录。为准确发送数据，RunReel 将直接记录的运动来源和暂停信息、连接设置及发送状态保存在设备中。您可以在 RunReel 中查看发送状态。此功能与可选的 Firebase 云同步独立运行。您授权读取 Health Connect 数据的其他应用可以按照各自的政策使用已发送的记录。在 RunReel 中断开连接或在 Android 中撤销权限后，后续发送将停止。删除 RunReel 账号也会删除该账号在设备上的连接数据。您可以在 Android Health Connect 的数据管理中另行查看或删除已发送的记录。</p>
+<p>您可以在 RunReel 的“设置 → 外部服务连接 → Health Connect”查看连接状态。独立保存的连接设置、记录来源、暂停信息和发送状态保存在设备的应用专用存储中，不参与 Android 应用备份或设备间传输。</p>
+<h3>保留与删除</h3>
+<p>您可在设置 → 账号或下方官方页面申请删除。Team DM Studio 通过账号已验证的邮箱确认身份，关闭 RunReel 云端访问并核对删除范围。确认删除 RunReel 账号及可用的云端数据后，运营人员会发送结果。如果可使用应用，收到确认后可重新登录并选择清理此设备上的账号数据。设备清理状态会通知运营人员。其他应用的登录及数据会保留。其他设备副本、访客数据、图库原件、导出文件、接收方副本和 Android 备份需单独管理。我们保留防止已删除 RunReel 账号重建所需的最少状态，以及确认处理情况或满足安全及法律需要的有限记录。已删除的文件可能按照 Cloud Storage 的恢复设置暂时保留。</p>
+<p>适用数据使用应用专用存储、与远程服务之间的加密传输，以及仅限相应账号的云端访问控制。您可以通过下方联系方式咨询查阅、更正或删除。</p>
+<p><a href="mailto:yeodolnim@gmail.com">通过邮件联系支持</a> · <a href="https://yeodolnim-lab.github.io/runreel-account-delete.html#zh-CN">官方账号删除页面</a></p>
+</section>
+<section id="es" lang="es" aria-labelledby="es-title"><h2 id="es-title">Política de privacidad de RunReel</h2>
+<h3>Cuenta y datos de actividad</h3>
+<p>Team DM Studio opera RunReel. Puedes registrar actividades como invitado. Si eliges iniciar sesión por correo o con Google, Firebase procesa el correo, el identificador de cuenta, el estado de autenticación, la dirección IP y datos del SDK.</p>
+<p>Los entrenamientos al aire libre usan ubicación precisa, fechas y datos de ruta para registrar, mostrar mapas y exportar. La cinta no requiere GPS. Puedes guardar actividades, vueltas, pasos, peso habitual, estatura y objetivos. La composición corporal ingresada manualmente, las etiquetas de medición, las notas de salud y las copias de fotos corporales permanecen en el almacenamiento privado del dispositivo, fuera de la sincronización de Firebase, la copia de Android y la transferencia entre dispositivos.</p>
+<p>Puedes gestionar el acceso a la ubicación y a los archivos desde los ajustes de Android. Durante un entrenamiento al aire libre, RunReel puede registrar tu ubicación con una notificación visible aunque la app no esté en pantalla.</p>
+<h3>Sincronización y copias de Android</h3>
+<p>La sincronización está desactivada de forma predeterminada. Al activarla, Firebase guarda actividades, rutas, vueltas, peso habitual, ajustes compatibles, objetivos e historias de ruta con derivados de fotos. Restaurar requiere otra acción. Las copias que ya estén en la nube pueden conservarse hasta la eliminación de la cuenta o el fin del plazo de retención. Según los ajustes de Android, la base de datos de actividad y peso habitual, algunos ajustes, los borradores de vídeo y las copias de fotos de historias de ruta pueden transferirse o respaldarse.</p>
+<h3>Fotos, vídeos, mapas y uso compartido</h3>
+<p>RunReel accede a los archivos que seleccionas y puede usar la cámara de Android para historias de ruta. Los archivos del estudio y las exportaciones quedan fuera de la sincronización de RunReel. Al compartir, el destinatario seleccionado puede recibir el archivo. Mapbox proporciona mapas, relieve y capturas y puede tratar datos de red y telemetría de ubicación y uso desidentificada. Puedes gestionar la telemetría en el menú de atribución del mapa. Firebase y Google proporcionan autenticación, nube, protección frente al abuso mediante App Check con Play Integrity y funciones Android de ubicación e inicio de sesión. La guía por voz usa la síntesis de voz de Android. La versión publicada no tiene anuncios ni integra directamente Firebase Analytics o Crashlytics.</p>
+<p>Las solicitudes de mapas pueden incluir la zona consultada y datos de red como la dirección IP. Una imagen o un vídeo compartidos pueden mostrar la ruta, la ubicación o la información que decidiste incluir.</p>
+<h3>Integración con Health Connect</h3>
+<p>Health Connect es opcional. Al conectar el servicio y conceder permisos de escritura, RunReel puede enviar a Health Connect de Android el tipo de actividad, las horas de inicio y fin, la distancia y las pausas registradas de los entrenamientos compatibles grabados directamente en RunReel. Puedes elegir qué entrenamientos anteriores compatibles enviar. El envío automático está desactivado de forma predeterminada. Se aplica solo a entrenamientos que termines después de activarlo y para los que RunReel pueda comprobar el origen y el registro completo de pausas. Compartir rutas GPS también está desactivado de forma predeterminada. Si activas esta opción y concedes el permiso de escritura por separado, se podrá incluir la ruta GPS registrada con las correcciones de ruta ya aplicadas en RunReel.</p>
+<p>Esta conexión no envía a Health Connect peso, composición corporal, ritmo cardíaco, etiquetas de medición, notas de salud ni fotos.</p>
+<p>Esta integración solo envía los datos de entrenamiento descritos arriba. RunReel no lee registros de Health Connect mediante esta integración. Para que los envíos sean precisos, RunReel guarda en el dispositivo el origen y las pausas de los entrenamientos registrados por la aplicación, los ajustes de la integración y el estado de los envíos. Puedes consultar el estado de los envíos en RunReel. Esta función es independiente de la sincronización opcional con Firebase. Las aplicaciones a las que concedas acceso de lectura a Health Connect pueden utilizar los datos enviados según sus propias políticas. Si desconectas la integración en RunReel o revocas el permiso en Android, se detendrán los envíos futuros. Eliminar tu cuenta de RunReel también elimina del dispositivo los datos de integración asociados a esa cuenta. Puedes consultar o eliminar los registros enviados por separado en los controles de datos de Health Connect de Android.</p>
+<p>En RunReel, consulta la conexión en Ajustes → Servicios externos → Health Connect. Los ajustes de la integración, el origen y las pausas de los registros y el estado del envío se guardan en el almacenamiento privado del dispositivo, excluido de las copias de Android y de la transferencia entre dispositivos.</p>
+<h3>Conservación y eliminación</h3>
+<p>Puedes solicitar la eliminación desde Ajustes → Cuenta o desde la página oficial. Team DM Studio verifica tu identidad mediante el correo verificado de la cuenta, bloquea el acceso a la nube de RunReel y revisa el alcance. El equipo de soporte confirma el resultado una vez eliminado el registro de RunReel y los datos activos de la nube. Si conservas la app, después de la confirmación puedes iniciar sesión otra vez y borrar los datos de ese dispositivo. El resultado de esta limpieza se comunica a soporte. El acceso y los datos de otras aplicaciones se conservan. Los datos en otros dispositivos, los datos de invitado, originales, exportaciones, copias de destinatarios y copias de Android se gestionan por separado. Conservamos el estado mínimo necesario para impedir la reactivación y registros limitados de confirmación o por motivos legales o de seguridad. Los archivos eliminados pueden conservarse temporalmente según la configuración de recuperación de Cloud Storage.</p>
+<p>Utilizamos almacenamiento privado de la app cuando corresponde, conexiones cifradas con servicios remotos y acceso autenticado a la nube de RunReel limitado a cada cuenta. Consulta abajo cómo pedir ayuda para acceder, corregir o eliminar tus datos.</p>
+<p><a href="mailto:yeodolnim@gmail.com">Contactar con soporte por correo</a> · <a href="https://yeodolnim-lab.github.io/runreel-account-delete.html#es">Página oficial de eliminación</a></p>
+</section>
+</main>
 </body>
 </html>

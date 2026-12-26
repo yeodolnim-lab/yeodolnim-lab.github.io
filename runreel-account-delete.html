@@ -1,365 +1,79 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <title>Delete your RunReel account</title>
-
-  <style>
-    body {
-      font: 16px/1.65 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      max-width: 760px;
-      margin: 44px auto;
-      padding: 0 22px;
-      color: #17211c;
-    }
-
-    h1, h2 {
-      line-height: 1.25;
-    }
-
-    h2 {
-      margin-top: 2rem;
-      color: #075985;
-    }
-
-    .meta {
-      color: #53625b;
-    }
-
-    .links {
-      margin: 1.5rem 0;
-      padding: 14px 16px;
-      border-left: 4px solid #075985;
-      background: #f0f9ff;
-    }
-
-    .warning {
-      margin: 1.5rem 0;
-      padding: 14px 16px;
-      border-left: 4px solid #c2410c;
-      background: #fff7ed;
-    }
-
-    li {
-      margin: 0.4rem 0;
-    }
-
-    a {
-      color: #0369a1;
-    }
-
-    hr {
-      margin: 3rem 0;
-      border: 0;
-      border-top: 1px solid #d1d5db;
-    }
-
-    @media (prefers-color-scheme: dark) {
-      body {
-        background: #111815;
-        color: #e4ece7;
-      }
-
-      h2 {
-        color: #7dd3fc;
-      }
-
-      .meta {
-        color: #b8c4bd;
-      }
-
-      .links {
-        background: #17232a;
-      }
-
-      .warning {
-        background: #292524;
-      }
-
-      a {
-        color: #7dd3fc;
-      }
-
-      hr {
-        border-top-color: #374151;
-      }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delete your RunReel account</title>
+<style>body{margin:2rem auto;padding:0 1.25rem;max-width:49rem;font:1rem/1.65 system-ui,sans-serif;color:#17211c;background:#f9fbfa}h1,h2,h3{line-height:1.25}h3{margin-top:1.7rem}nav{display:flex;gap:.5rem 1rem;flex-wrap:wrap}section{border-top:1px solid #c8d8d0;margin:1.8rem 0;padding-top:.75rem}a{color:#07553d;text-underline-offset:.15em}a:focus-visible{outline:2px solid #046548;outline-offset:.2rem}</style>
 </head>
-
 <body>
-
-<h1>Delete your RunReel account</h1>
-
-<p class="meta">
-  <strong>App:</strong> RunReel<br>
-  <strong>Developer:</strong> Team DM Studio<br>
-  <strong>Support:</strong>
-  <a href="mailto:yeodolnim@gmail.com">yeodolnim@gmail.com</a>
-</p>
-
-<div class="links">
-  <strong>Related links</strong><br>
-  <a href="https://yeodolnim-lab.github.io/runreel-privacy.html">
-    RunReel Privacy Policy
-  </a><br>
-  <a href="https://yeodolnim-lab.github.io/">
-    Team DM Studio
-  </a>
-</div>
-
-<h2>Delete your account in the app</h2>
-
-<ol>
-  <li>Open RunReel.</li>
-  <li>Go to <strong>Settings → Account</strong>.</li>
-  <li>Select <strong>Delete Account</strong>.</li>
-  <li>Review the deletion warning.</li>
-  <li>Confirm the deletion request.</li>
-</ol>
-
-<p>
-  If RunReel requires recent authentication, sign in again
-  and repeat the deletion request shortly afterward.
-</p>
-
-<div class="warning">
-  <strong>Important:</strong>
-  Deleting your RunReel account is intended to permanently remove
-  your RunReel cloud data and the associated Firebase Authentication
-  account. This action may not be reversible.
-</div>
-
-<h2>Request deletion without the app</h2>
-
-<p>
-  If you cannot access RunReel, you can request deletion by email.
-</p>
-
-<p>
-  Send an email to:
-  <strong>
-    <a href="mailto:yeodolnim@gmail.com">
-      yeodolnim@gmail.com
-    </a>
-  </strong>
-</p>
-
-<p>
-  Suggested subject:
-  <strong>RunReel account deletion request</strong>
-</p>
-
-<p>
-  For account verification, please send the request from the email
-  address used to create or sign in to your RunReel account.
-</p>
-
-<p>
-  Do not send your password, authentication token, Firebase UID,
-  GPS coordinates, health information, or other unnecessary
-  sensitive information.
-</p>
-
-<p>
-  Team DM Studio may request a limited verification step
-  to confirm that the requester controls the relevant account.
-</p>
-
-<h2>Data deleted</h2>
-
-<p>
-  When account deletion is completed, RunReel is designed to delete
-  data associated with the RunReel account, including:
-</p>
-
-<ul>
-  <li>RunReel Firebase Authentication account;</li>
-
-  <li>
-    RunReel Firestore profile and account-related records;
-  </li>
-
-  <li>
-    activity records, laps, cadence information,
-    and related activity metadata;
-  </li>
-
-  <li>
-    RunReel Route Story titles, descriptions,
-    and synchronized Story information;
-  </li>
-
-  <li>
-    weight history, height, target weight,
-    and configured activity goals;
-  </li>
-
-  <li>
-    RunReel Cloud Storage GPS route backups;
-  </li>
-
-  <li>
-    synchronized Story image data or derivatives
-    stored by RunReel.
-  </li>
-</ul>
-
-<h2>Shared Firebase Authentication</h2>
-
-<p>
-  RunReel uses a Firebase project that may also support
-  other applications from the same developer.
-</p>
-
-<p>
-  RunReel account deletion is restricted to RunReel's own
-  Firestore and Cloud Storage namespaces.
-  RunReel does not intentionally delete another application's
-  Firestore or Cloud Storage data.
-</p>
-
-<p>
-  However, the Firebase Authentication identity may be shared
-  across applications in the same Firebase project.
-  Deleting that authentication identity may therefore prevent
-  the user from signing in to another application that uses
-  the same Firebase Authentication account.
-</p>
-
-<p>
-  RunReel displays a warning before requesting deletion
-  of the authentication identity.
-</p>
-
-<h2>Data not automatically deleted from your device</h2>
-
-<p>
-  Account deletion does not necessarily remove every file
-  stored locally on the user's device.
-</p>
-
-<p>
-  Local guest data, locally stored app data,
-  downloaded or exported images, exported videos,
-  and media already shared to another application
-  may need to be deleted separately by the user.
-</p>
-
-<p>
-  Local data can be removed by using available delete functions,
-  clearing RunReel app data, deleting exported media,
-  or uninstalling the application, depending on the type of data.
-</p>
-
-<p>
-  Content already shared with another application or service
-  is subject to that recipient's own storage and deletion policies.
-</p>
-
-<h2>Retention</h2>
-
-<p>
-  RunReel does not currently claim a special retention period
-  after a completed account-deletion request.
-</p>
-
-<p>
-  Limited information may be retained when required by law,
-  or when reasonably necessary for security, fraud prevention,
-  dispute resolution, or completion of an unresolved deletion request.
-</p>
-
-<h2>Contact</h2>
-
-<p>
-  Questions about account deletion can be sent to:
-</p>
-
-<p>
-  <strong>Email:</strong>
-  <a href="mailto:yeodolnim@gmail.com">
-    yeodolnim@gmail.com
-  </a>
-</p>
-
-<p>
-  <strong>Privacy Policy:</strong>
-  <a href="https://yeodolnim-lab.github.io/runreel-privacy.html">
-    https://yeodolnim-lab.github.io/runreel-privacy.html
-  </a>
-</p>
-
-<p>
-  <strong>Developer website:</strong>
-  <a href="https://yeodolnim-lab.github.io/">
-    https://yeodolnim-lab.github.io/
-  </a>
-</p>
-
-<hr>
-
-<h1 lang="ko">RunReel 계정 삭제 안내</h1>
-
-<p lang="ko">
-  RunReel 앱에서
-  <strong>설정 → 계정 → 계정 삭제</strong>
-  메뉴를 통해 계정 삭제를 요청할 수 있습니다.
-</p>
-
-<p lang="ko">
-  앱을 사용할 수 없는 경우
-  RunReel에서 사용한 이메일 주소로
-  아래 지원 이메일에 계정 삭제를 요청할 수 있습니다.
-</p>
-
-<p lang="ko">
-  <strong>
-    <a href="mailto:yeodolnim@gmail.com">
-      yeodolnim@gmail.com
-    </a>
-  </strong>
-</p>
-
-<p lang="ko">
-  이메일 제목은
-  <strong>RunReel account deletion request</strong>
-  로 작성할 수 있습니다.
-</p>
-
-<p lang="ko">
-  비밀번호, 인증 토큰, Firebase UID,
-  GPS 좌표, 건강정보 등 불필요한 민감정보는
-  이메일로 보내지 마세요.
-</p>
-
-<p lang="ko">
-  계정 삭제가 완료되면 RunReel의 클라우드 운동 기록,
-  경로 백업, 랩 기록, Route Story 정보,
-  키·체중·목표체중·운동 목표 등의 데이터와
-  Firebase 인증 계정 삭제가 처리됩니다.
-</p>
-
-<p lang="ko">
-  다만 Firebase Authentication 계정이 같은 개발자의 다른 앱과
-  공유되는 경우 해당 인증 계정을 삭제하면
-  다른 앱에서도 로그인할 수 없게 될 수 있습니다.
-</p>
-
-<p lang="ko">
-  기기에 저장된 게스트 데이터, 내보낸 사진이나 동영상,
-  이미 다른 앱이나 서비스에 공유된 파일은
-  별도로 삭제해야 할 수 있습니다.
-</p>
-
-<p lang="ko">
-  개인정보처리방침:
-  <a href="https://yeodolnim-lab.github.io/runreel-privacy.html">
-    RunReel 개인정보처리방침
-  </a>
-</p>
-
+<header><h1>Delete your RunReel account</h1><nav aria-label="Languages"><a href="#en" lang="en" hreflang="en">English</a><a href="#ko" lang="ko" hreflang="ko">한국어</a><a href="#ja" lang="ja" hreflang="ja">日本語</a><a href="#zh-CN" lang="zh-CN" hreflang="zh-CN">简体中文</a><a href="#es" lang="es" hreflang="es">Español</a></nav></header>
+<main>
+<section id="en" lang="en" aria-labelledby="en-title"><h2 id="en-title">Delete your RunReel account</h2>
+<h3>Submit a request</h3>
+<p>Team DM Studio operates RunReel. You can request deletion even if the app is no longer installed.</p>
+<p>In the app, open Settings → Account → Request account deletion. It opens this same support page. The request starts with support and does not show an immediate deletion confirmation.</p>
+<p>Without the app, contact support using the link below. Tell us whether you want to clean this device as part of the request or only close your RunReel cloud account. We send an ownership check to the verified address on the account. Never send passwords, sign-in codes, tokens, photos or health records.</p>
+<p><a href="mailto:yeodolnim@gmail.com?subject=RunReel%20account%20deletion%20request">Email support</a> · <a href="https://yeodolnim-lab.github.io/runreel-privacy.html#en">Privacy policy</a></p>
+<p>Keep the case number for follow-ups. The operator verifies ownership through a one-time case response sent to the verified email address on your RunReel account.</p>
+<h3>Verification and deletion</h3>
+<p>After verifying you and checking the scope, the operator freezes RunReel cloud access for this account and blocks Cloud Sync. If you requested local cleanup, follow the operator’s instructions, sign in again with the same account and choose Clean account data on this device. This removes the eligible local account data and its Health Connect integration settings and reports completion. A web-only request does not confirm cleanup on a device.</p>
+<p>The operator removes the RunReel registration and active associated cloud data. This includes exercise, routes, laps, weight, goals, supported profile settings, and Route Story records or files held only in the cloud. If processing is interrupted, it resumes under the same case number. Support confirms completion after checks, including a freeze period of at least seven days for in-flight uploads. Deleted files may stay temporarily recoverable under the Cloud Storage recovery settings. We retain the minimum closure status to prevent recreation and limited records for confirmation, security or legal needs.</p>
+<h3>Data managed separately</h3>
+<p>Your shared sign-in and other apps’ data remain available. Guest data, original gallery files, exports, copies shared with other apps or people, other devices and Android backups are managed separately. Use Android Health Connect’s data controls to separately delete workouts already sent there.</p>
+</section>
+<section id="ko" lang="ko" aria-labelledby="ko-title"><h2 id="ko-title">RunReel 계정 삭제</h2>
+<h3>삭제 요청 접수</h3>
+<p>RunReel 운영자는 Team DM Studio입니다. 앱을 지운 뒤에도 계정 삭제를 요청할 수 있습니다.</p>
+<p>앱에서 설정 → 계정 → 계정 삭제 요청을 선택하면 이 공식 페이지가 열립니다. 운영자에게 요청을 접수하는 단계입니다.</p>
+<p>앱 없이도 아래 지원 링크에서 요청할 수 있습니다. RunReel 클라우드 계정 삭제와 함께 신청 기기의 자료도 정리할지 알려주세요. 계정에 등록된 검증 이메일로 본인 확인을 요청합니다. 비밀번호, 로그인 코드, 토큰, 사진이나 건강 기록은 보내지 마세요.</p>
+<p><a href="mailto:yeodolnim@gmail.com?subject=RunReel%20account%20deletion%20request">이메일로 문의·삭제 요청</a> · <a href="https://yeodolnim-lab.github.io/runreel-privacy.html#ko">개인정보처리방침</a></p>
+<p>추가 문의에는 같은 요청 번호를 사용해 주세요. 운영자는 RunReel 계정에 등록된 검증 이메일로 해당 요청에만 사용할 수 있는 확인 문구를 보내 본인 여부를 확인합니다.</p>
+<h3>본인 확인 후 삭제</h3>
+<p>본인과 삭제 범위를 확인한 뒤 운영자는 해당 계정의 RunReel 클라우드 접근을 동결하고 Cloud Sync를 차단합니다. 이 기기의 정리도 요청했다면 안내에 따라 같은 계정으로 다시 로그인하고 ‘이 기기의 계정 데이터 정리’를 선택하세요. 해당 계정의 앱 전용 데이터와 Health Connect 연동의 로컬 상태를 정리하고 기기 처리 결과를 운영자에게 전달합니다. 웹에서 클라우드 계정만 삭제하는 요청에서는 기기의 정리 여부를 확인할 수 없습니다.</p>
+<p>운영자는 RunReel 계정 등록과 활성 클라우드 자료를 정리합니다. 운동, 경로, 랩, 체중, 목표, 지원 프로필 설정과 클라우드에만 남은 Route Story 기록 및 파일도 포함됩니다. 중간에 처리가 멈추면 같은 요청 번호로 재개합니다. 진행 중 업로드에 대비한 최소 7일 동결 확인 기간 등 필요한 확인을 마친 뒤 완료를 안내합니다. 삭제된 파일은 Cloud Storage 복구 설정에 따라 일시 보관될 수 있습니다. 계정 재생성을 막는 데 필요한 최소 상태와 확인·보안·법령상 필요한 제한된 처리 기록을 보관합니다.</p>
+<h3>별도로 관리하는 데이터</h3>
+<p>공유 로그인과 다른 앱의 데이터는 유지됩니다. 게스트 데이터, 갤러리 원본, 내보낸 파일, 다른 앱이나 상대방에게 보낸 사본, 다른 기기의 데이터와 Android 백업은 별도로 관리합니다. 이미 전송한 운동 기록은 Android Health Connect의 데이터 관리에서 별도로 삭제할 수 있습니다.</p>
+</section>
+<section id="ja" lang="ja" aria-labelledby="ja-title"><h2 id="ja-title">RunReel アカウントを削除</h2>
+<h3>削除を申請する</h3>
+<p>RunReel の運営者は Team DM Studio です。アプリを削除済みでも申請できます。</p>
+<p>アプリの設定 → アカウント → アカウント削除を申請からこの公式ページを開けます。申請は運営者が受け付けます。</p>
+<p>アプリを使わずに申請するには下のサポート窓口にご連絡ください。クラウドアカウントだけを削除するか、この端末のデータも削除するかお知らせください。確認済みの登録メールで本人確認を行います。パスワード、ログインコード、トークン、写真、健康記録は送信しないでください。</p>
+<p><a href="mailto:yeodolnim@gmail.com?subject=RunReel%20account%20deletion%20request">メールでサポートに連絡</a> · <a href="https://yeodolnim-lab.github.io/runreel-privacy.html#ja">プライバシーポリシー</a></p>
+<p>お問い合わせには同じ受付番号をお使いください。運営者は RunReel の確認済み登録メールに申請専用の確認情報を送り、本人確認を行います。</p>
+<h3>本人確認後の削除</h3>
+<p>本人と対象データを確認した後、運営者はそのアカウントの RunReel クラウドへのアクセスを凍結し、同期を停止します。この端末の削除も申請した場合は、同じアカウントで再ログインし、この端末のアカウントデータを削除する項目を選択してください。対象のローカルデータとヘルスコネクト連携情報が削除され、運営者に結果が伝わります。ウェブでクラウドのみの削除を申請した場合、端末の処理は確認できません。</p>
+<p>RunReel の登録と対象のクラウドデータを削除します。運動、ルート、ラップ、体重、目標、対象のプロフィール設定、クラウドにのみ残っているルートストーリーの記録やファイルが含まれます。中断した場合は同じ受付番号で再開します。進行中のアップロードに備え、凍結後の少なくとも 7 日間の確認期間などを経て完了をお知らせします。削除済みファイルは Cloud Storage の復旧設定に応じて一時的に保持される場合があります。アカウントの再作成防止に必要な最小限の状態と、確認・セキュリティ・法令上必要な処理記録を保持します。</p>
+<h3>個別に管理するデータ</h3>
+<p>共通のログインと他のアプリのデータは保たれます。ゲストデータ、ギャラリー原本、書き出したファイル、共有先のコピー、他の端末や Android のバックアップは個別に管理します。送信済みの運動記録は Android のヘルスコネクトのデータ管理で別途削除できます。</p>
+</section>
+<section id="zh-CN" lang="zh-CN" aria-labelledby="zh-CN-title"><h2 id="zh-CN-title">删除 RunReel 账号</h2>
+<h3>提交删除请求</h3>
+<p>RunReel 由 Team DM Studio 运营。即使已经卸载应用，也可以提交申请。</p>
+<p>在应用中打开设置 → 账号 → 申请删除账号即可进入此页面。运营人员会受理申请。</p>
+<p>如果没有安装应用，请通过下方支持链接提交申请。请说明只删除 RunReel 云端账号，还是同时清理发起请求的设备。我们会向该账号已验证的邮箱发送身份确认。请勿发送密码、登录验证码、令牌、照片或健康记录。</p>
+<p><a href="mailto:yeodolnim@gmail.com?subject=RunReel%20account%20deletion%20request">通过邮件联系支持</a> · <a href="https://yeodolnim-lab.github.io/runreel-privacy.html#zh-CN">隐私政策</a></p>
+<p>后续联系请使用同一请求编号。运营人员向 RunReel 账号已验证的邮箱发送本次请求专用的确认信息。</p>
+<h3>确认身份后的处理流程</h3>
+<p>确认身份并核对删除范围后，运营人员将冻结该账号的 RunReel 云端访问并停止云同步。如也申请清理此设备，请按指引使用同一账号重新登录并选择清理此设备上的账号数据。属于该账号的本地应用数据及 Health Connect 连接数据将被清理，结果会通知运营人员。通过网页仅删除云端账号时，无法确认设备已经清理。</p>
+<p>运营人员删除 RunReel 账号登记及关联的有效云端数据，包括运动、路线、分段、体重、目标、支持的资料设置及仅存于云端的路线故事记录或文件。处理如有中断，将使用原请求编号继续。为处理进行中的上传，冻结后至少等待七天并完成核查，然后通知您。删除的文件可能按照 Cloud Storage 的恢复设置暂时保留。我们保留防止账号重新创建所需的最少状态，并保留确认、安全或法律需要的有限记录。</p>
+<h3>需单独管理的数据</h3>
+<p>共享登录和其他应用的数据会保留。访客数据、图库原件、导出文件、已分享的副本、其他设备上的数据和 Android 备份需单独管理。已发送的运动记录可在 Android Health Connect 的数据管理中另行删除。</p>
+</section>
+<section id="es" lang="es" aria-labelledby="es-title"><h2 id="es-title">Eliminar tu cuenta de RunReel</h2>
+<h3>Solicitar la eliminación</h3>
+<p>RunReel es un servicio de Team DM Studio. Puedes solicitar la eliminación aunque ya hayas desinstalado la app.</p>
+<p>En la app, abre Ajustes → Cuenta → Solicitar la eliminación de la cuenta. Se abrirá esta página oficial para contactar con nosotros.</p>
+<p>Si no tienes la app, solicita la eliminación mediante el enlace de soporte. Indica si solo deseas cerrar la cuenta de RunReel en la nube o si también quieres limpiar el dispositivo desde el que haces la solicitud. Enviaremos la verificación al correo verificado de la cuenta. No envíes contraseñas, códigos de inicio de sesión, tokens, fotos ni datos de salud.</p>
+<p><a href="mailto:yeodolnim@gmail.com?subject=RunReel%20account%20deletion%20request">Contactar con soporte por correo</a> · <a href="https://yeodolnim-lab.github.io/runreel-privacy.html#es">Política de privacidad</a></p>
+<p>Conserva el número de solicitud. El equipo de soporte verifica la titularidad con una confirmación de un solo uso que envía al correo verificado de tu cuenta de RunReel.</p>
+<h3>Verificación y eliminación</h3>
+<p>Tras verificar tu identidad y el alcance de la solicitud, el operador bloquea el acceso a la nube de tu cuenta y detiene la sincronización de RunReel. Si pediste limpiar el dispositivo, vuelve a iniciar sesión con la misma cuenta y selecciona el borrado de los datos de la cuenta en este dispositivo. Se eliminan los datos locales correspondientes y el estado de la integración con Health Connect. Se comunica el resultado a soporte. Una solicitud por web que solo cubra la nube no permite confirmar la limpieza del dispositivo.</p>
+<p>El operador elimina el registro de RunReel y los datos activos de la nube, incluidos entrenamientos, rutas, vueltas, peso, objetivos, ajustes de perfil compatibles y registros o archivos de historias de ruta que solo existan en la nube. Si se interrumpe el proceso, se reanuda con el mismo número. Te avisamos después de las comprobaciones. El bloqueo incluye un plazo mínimo de siete días para las cargas en curso. Los archivos eliminados pueden conservarse temporalmente según los ajustes de recuperación de Cloud Storage. Conservamos el estado mínimo para evitar que vuelva a crearse la cuenta y registros limitados de confirmación, seguridad o cumplimiento legal.</p>
+<h3>Datos que se gestionan por separado</h3>
+<p>Se conservan el inicio de sesión compartido y los datos de otras apps. Los datos de invitado, originales de la galería, exportaciones, copias compartidas, datos de otros dispositivos y copias de Android se gestionan por separado. Borra los entrenamientos ya enviados desde los controles de datos de Health Connect en Android.</p>
+</section>
+</main>
 </body>
 </html>
